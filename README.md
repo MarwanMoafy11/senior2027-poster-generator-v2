@@ -1,4 +1,5 @@
 # Senior 2027 — Poster Generator
+test
 
 A small Next.js site, built to work like the FCAI CU poster generator: students upload a portrait,
 drop it into a circular photo slot on a chosen design, add their name/ID/department, and submit
