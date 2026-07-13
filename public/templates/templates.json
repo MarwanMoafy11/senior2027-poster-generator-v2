@@ -1,0 +1,50 @@
+[
+  {
+    "id": "design-2",
+    "name": "Design 2",
+    "file": "/templates/design-2.jpg",
+
+    "canvasWidth": 1080,
+    "canvasHeight": 1350,
+
+    "circle": {
+      "cx": 540,
+      "cy": 610,
+      "r": 320
+    },
+
+    "namePos": {
+      "x": 553,
+      "y": 1120,
+
+      "fontSize": 50,
+      "fontFamily": "Cinzel",
+      "fontWeight": "700",
+
+      "color": "#223C5C",
+
+      "stroke": "#2B2332",
+      "strokeWidth": 3,
+
+      "shadow": "#C9986A",
+      "shadowBlur": 15
+    },
+
+    "deptPos": {
+      "x": 550,
+      "y": 1260,
+
+      "fontSize": 30,
+      "fontFamily": "Poppins",
+      "fontWeight": "800",
+
+      "color": "#9C7440",
+
+      "stroke": "#FFF7E8",
+      "strokeWidth": 2,
+
+      "shadow": "#DCC6A2",
+      "shadowBlur": 8
+    }
+  }
+]
